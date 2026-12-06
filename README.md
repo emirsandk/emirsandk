@@ -45,6 +45,20 @@ These links are professional project references; client source code is not inclu
 - E-commerce and payment integration components
 - Developer tools and legacy PHP modernization
 
+## GitHub statistics
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=emirsandk&show_icons=true&theme=transparent)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=emirsandk&layout=compact&theme=transparent)
+
+![Contribution streak](https://streak-stats.demolab.com?user=emirsandk&theme=transparent)
+
+## Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emirsandk/emirsandk/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/emirsandk/emirsandk/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## GitHub
 
 Explore my [repositories](https://github.com/emirsandk?tab=repositories) and [contributions](https://github.com/emirsandk).
