@@ -47,17 +47,16 @@ These links are professional project references; client source code is not inclu
 
 ## GitHub statistics
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=emirsandk&show_icons=true&theme=transparent)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=emirsandk&layout=compact&theme=transparent)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Femirsandk&query=%24.public_repos&label=Public%20repositories&logo=github&color=2ea44f)](https://github.com/emirsandk?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/emirsandk?label=Followers&logo=github)](https://github.com/emirsandk?tab=followers)
 
 ![Contribution streak](https://streak-stats.demolab.com?user=emirsandk&theme=transparent)
 
 ## Contribution snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emirsandk/emirsandk/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/emirsandk/emirsandk/output/github-contribution-grid-snake.svg" />
-</picture>
+<!-- SNAKE_ANIMATION_START -->
+[View contribution activity](https://github.com/emirsandk#year-list-container)
+<!-- SNAKE_ANIMATION_END -->
 
 ## GitHub
 
